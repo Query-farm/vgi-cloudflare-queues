@@ -1,8 +1,7 @@
 {
   "service": "queues",
-  "candidate_repository": "Query-farm/vgi-cloudflare-queues",
+  "repository": "Query-farm/vgi-cloudflare-queues",
   "bin": "vgi-cloudflare-queues-worker",
   "entry": "src/entries/queues.ts",
-  "version": "0.1.0",
-  "published": false
+  "version": "0.1.0"
 }
